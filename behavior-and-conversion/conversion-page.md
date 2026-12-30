@@ -10,7 +10,7 @@
 
 \[설정 > 페이지 > 전환페이지] 메뉴에서 우측 하단의 \[추가] 버튼을 클릭합니다.
 
-<figure><img src="../.gitbook/assets/cp-menu.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/c2.png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -19,7 +19,7 @@
 * 전환명: 전환 구분(회원가입, 구매, 주문완료, 신청완료, 기타 등)을 선택한 후 전환명을 입력합니다. 입력한 전환명은 통계 리포트에 동일하게 표시됩니다.
 * 페이지 URL: \[찾기]를 클릭해 페이지 목록에서 설정하려는 페이지를 선택합니다. 찾는 페이지가 없다면 해당 페이지에 분석 스크립트가 정상 설치되어 있는지 확인해 주세요.
 
-<figure><img src="../.gitbook/assets/cp-select-name-url.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/c3.png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -27,9 +27,9 @@
 
 전환명과 페이지 URL 선택을 완료하면 \[등록]을 클릭합니다. 설정 리스트에 정상 등록되면 그 시점 이후부터 전환이 분석됩니다.
 
-<figure><img src="../.gitbook/assets/cp-register.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/c4.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/cp-list-confirm.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/c5.png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
 {% endstepper %}
 
