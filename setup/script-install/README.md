@@ -12,5 +12,5 @@
 
 * 스크립트 설치가 어렵다면 에이스카운터의 전문 개발자를 통해 설치 대행 서비스를 맡겨 보세요.
 * 설치는 최초 1회 무료 설치 지원 드립니다.
-* 소스를 수정할 수 있는 [FTP](https://acecounter.gitbook.io/guide/utilize/term/ftp) 정보 (FTP 주소, PORT, ID, PW)를 전달 주셔야 합니다.
+* 소스를 수정할 수 있는 FTP 정보 (FTP 주소, PORT, ID, PW)를 전달 주셔야 합니다.
 * [**설치 대행 서비스 신청하기**](https://www.acecounter.com/stat/my/my_codeset_info.amz)(서비스 로그인 후 신청 가능)
