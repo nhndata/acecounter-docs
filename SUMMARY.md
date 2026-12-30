@@ -14,7 +14,7 @@
 * [분석 스크립트 설치](setup/script-install/README.md)
   * [기본 스크립트 설치](setup/script-install/basic-script.md)
   * [환경변수 스크립트 설치](setup/script-install/variable-script.md)
-  * [클릭 이벤트(링크 클릭) 분석 설치](setup/script-install/click-event.md)
+  * [클릭 이벤트 분석 설치](setup/script-install/click-event.md)
   * [구 버전 스크립트 안내](setup/script-install/legacy-script.md)
 * [추가 설치 및 연동](setup/special-environments/README.md)
   * [첫 페이지 강제 이동 사이트 설치](setup/special-environments/forced-redirect.md)
